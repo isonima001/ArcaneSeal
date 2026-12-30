@@ -1,0 +1,68 @@
+Arcane Seal 0.2.1 | 第三方代码和运行时前置
+Bundled C++ source and license notices
+
+Local paths below are relative to the source root or Docs/ArcaneSeal in
+the main download. The source archive contains the build inputs in vendor/.
+Selected upstream files are included without edits. Examples, tests, binary
+fixtures and unused optional components of those projects are omitted.
+The CMake build uses std::format. No bundled copy of fmt is used or shipped.
+
+1. CommonLibSSE-NG 3.6.0 (CharmedBaryon and contributors)
+   Copyright (c) 2018 Ryan-rsm-McKenzie
+   MIT, see licenses/CommonLibSSE-NG.txt
+   https://github.com/CharmedBaryon/CommonLibSSE-NG/tree/b93280e832f263dbef44e44cbe2936622a02f91a
+   vendor/CommonLibSSE-NG-main/
+
+2. spdlog 1.14.1
+   Copyright (c) 2016 Gabi Melman
+   Individual files retain notices including Alexander Dalshov and spdlog
+   contributors (2016) and ZVYAGIN.Alexander@gmail.com (2019).
+   MIT, see licenses/spdlog.txt
+   https://github.com/gabime/spdlog/tree/27cb4c76708608465c413f6d0e6b8d99a4d84302
+   vendor/spdlog-1.14.1/
+
+3. JSON for Modern C++ 3.11.3
+   Copyright (c) 2013-2023 Niels Lohmann <https://nlohmann.me>
+   Includes Hedley macros, Copyright (c) 2016-2021 Evan Nemerson.
+   MIT, see licenses/nlohmann-json.txt and notices in vendor/json.hpp
+   https://github.com/nlohmann/json/tree/v3.11.3
+
+4. rapidcsv 8.83
+   Copyright (C) 2017-2024 Kristofer Berggren. All rights reserved.
+   BSD 3-Clause, see licenses/rapidcsv.txt and vendor/rapidcsv.h
+   https://github.com/d99kris/rapidcsv/tree/v8.83
+
+Separately installed software | 需另行安装，两个压缩包均不包含下列前置
+
+Arcane Seal implements a client of two public runtime protocols in
+native/RuntimeAPI.h. It asks SKSE for the DAVE revision 001 interface
+and queries the loaded Prisma UI module for its v1 interface. This build
+does not include the upstream API implementation files, their framework
+source trees, their DLLs or the Ultralight SDK. Their own terms apply.
+References to these projects do not imply endorsement.
+
+Dynamic Armor Variants Extended — PenguinToast, based on Dynamic Armor
+Variants by Parapets. Public interface reference and upstream GPLv3 license
+https://github.com/PenguinToast/DynamicArmorVariants-Extended
+https://www.nexusmods.com/skyrimspecialedition/mods/175181
+
+Prisma UI — StarkMP and contributors. Upstream license and v1 API reference
+https://github.com/PrismaUI-SKSE/framework/blob/main/LICENSE.md
+https://github.com/PrismaUI-SKSE/framework/releases/tag/1.5.1
+https://www.nexusmods.com/skyrimspecialedition/mods/148718
+
+Skyrim Special Edition and Creation Kit — Bethesda Game Studios
+Skyrim Script Extender — SKSE Team | https://skse.silverlock.org/
+Address Library for SKSE Plugins — meh321
+https://www.nexusmods.com/skyrimspecialedition/mods/32444
+Papyrus Extender and Tweaks — powerofthree
+https://www.nexusmods.com/skyrimspecialedition/mods/22854
+https://www.nexusmods.com/skyrimspecialedition/mods/51073
+Prisma UI keyboard prerequisite (one of the following)
+https://www.nexusmods.com/skyrimspecialedition/mods/92948
+https://www.nexusmods.com/skyrimspecialedition/mods/3620
+Microsoft Visual C++ Redistributable x64
+https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+
+No game data, outfit assets, SKSE build scripts, third-party Papyrus
+declarations or compiler binaries are included.

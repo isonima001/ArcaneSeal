@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秘法铭刻</title><link rel="stylesheet" href="seal.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sigil" viewBox="0 0 100 100">
+ <circle cx="50" cy="50" r="39" stroke-width=".75"/><circle cx="50" cy="50" r="35" stroke-dasharray="1 4" stroke-width="2"/>
+ <path d="M50 2 82 50 50 98 18 50Z M3 50 50 29 97 50 50 71Z M24 23 76 77 M76 23 24 77"/>
+ <path d="M50 18 68 50 50 82 32 50Z" fill="#162c31" stroke-width="2"/>
+ <path d="M50 31 60 50 50 69 40 50Z" fill="#7fd8ca" stroke="#c8fff0"/>
+ <path d="M50 31 50 69 40 50Z" fill="#337e7d" stroke="none"/>
+</symbol>
+<symbol id="plate" viewBox="0 0 32 32"><path d="M11 4 4 7 2 13 8 15 7 27 16 30 25 27 24 15 30 13 28 7 21 4 Q16 14 11 4Z M6 7 9 13 16 17 23 13 26 7 M8 22 16 25 24 22 M16 17V25"/></symbol>
+<symbol id="helm" viewBox="0 0 32 32"><path d="M5 23V15Q6 4 16 4T27 15V23L20 29V20L25 16L16 18L7 16L12 20V29Z M16 4V15 M5 13H27 M16 18V25"/></symbol>
+<symbol id="hand" viewBox="0 0 32 32"><path d="M11 28 6 18 3 13Q3 10 6 11L11 15 8 6Q9 3 11 5L15 13 14 4Q15 1 18 4L19 12 21 5Q23 3 24 6L23 14 26 10Q29 9 28 13L23 25 23 28Z M10 24 23 22"/></symbol>
+<symbol id="boot" viewBox="0 0 32 32"><path d="M12 4H26L24 19 26 26H5Q3 21 10 19L14 15Z M13 9H25 M14 15 24 18 M5 23H24"/></symbol>
+<symbol id="shield" viewBox="0 0 32 32"><path d="M16 3 27 7Q28 23 16 29Q4 23 5 7Z M16 8 22 10Q22 19 16 23Q10 19 10 10Z"/></symbol>
+<symbol id="dress" viewBox="0 0 32 32"><path d="M12 3 8 6 12 13 5 27Q16 31 27 27L20 13 24 6 20 3Q16 11 12 3Z M12 13H20 M11 16H21 M15 19 13 28 M18 19 20 28"/></symbol>
+<symbol id="gem" viewBox="0 0 32 32"><path d="M15 2 25 9 21 25 14 30 7 21 8 9Z M15 2 12 11 14 30 20 12 15 2 M8 9 12 11 20 12 25 9 M7 21 14 30"/></symbol>
+<symbol id="jewel" viewBox="0 0 32 32"><path d="M3 4Q5 15 16 17Q27 15 29 4 M16 12 22 21 16 30 10 21Z M16 17V25"/></symbol>
+<symbol id="search" viewBox="0 0 32 32"><circle cx="13" cy="13" r="9"/><path d="M20 20 29 29"/></symbol>
+</defs></svg>
+<main id="panel" hidden>
+ <div class="shell">
+ <header>
+  <svg class="logo"><use xlink:href="#sigil"/></svg>
+  <div class="brand"><h1>秘法铭刻</h1><small>ARCANE SEAL</small></div>
+  <nav><button id="bind">封印</button><button id="release">解封</button></nav>
+  <div class="stats">附魔等级 <b id="level"></b><i></i>已封印 <b id="count"></b><span> / 12</span></div>
+  <button id="exit" aria-label="关闭">×</button>
+ </header>
+ <div id="body">
+  <section>
+   <div id="browse"><h2 id="heading"></h2><span id="total"></span>
+    <label><svg><use xlink:href="#search"/></svg><input type="text" placeholder="搜索名称或部位" id="query" maxlength="64" autocomplete="off"><button id="clear" aria-label="清空">×</button></label>
+   </div>
+   <div id="filters"></div>
+   <div id="columns"></div>
+   <div id="list" tabindex="0"></div>
+  </section>
+  <aside>
+   <div class="crest"><div></div><svg><use xlink:href="#sigil"/></svg><div></div></div>
+   <div id="choices"></div>
+   <div id="note"></div>
+   <button id="confirm" disabled></button>
+  </aside>
+ </div>
+ <footer><span id="message" role="status"></span><div><button id="reload">刷新背包</button><kbd>Esc</kbd> 关闭</div></footer>
+ </div>
+</main>
+<script src="seal.js"></script></body></html>

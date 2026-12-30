@@ -1,0 +1,35 @@
+Arcane Seal - Equipment Transmog | 秘法铭刻
+Version 0.2.1, public source edition, 2026-12-30
+Copyright (C) 2026 Arcane Seal contributors
+
+The original Arcane Seal code, interface, scripts, generated plugin records,
+documentation and build tools are free software. You may redistribute and
+modify them under the terms of the GNU General Public License, version 3
+only, as published by the Free Software Foundation. See COPYING.txt for the
+complete license. The permission below also applies to these original parts.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY, including the implied warranties of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for details.
+
+Additional permission under GNU GPL version 3 section 7
+
+For their contributions to Arcane Seal, the copyright holders permit linking
+or combining this work with Skyrim Special Edition, SKSE64 and the separately
+installed runtime dependencies identified in THIRD_PARTY.txt through their
+published interfaces, and conveying the resulting work. Corresponding Source
+for Arcane Seal need not include the code of those separately supplied
+programs. This permission grants no rights to distribute those programs or
+their assets. All other GPL obligations for Arcane Seal remain in effect.
+
+Scope
+
+Files in vendor/ remain under their upstream licenses. See THIRD_PARTY.txt
+and licenses/ for attributions and exact terms. This notice does not relicense
+third-party files, the text of licenses, or the external game and frameworks.
+SOURCE.txt identifies where to obtain the matching source and how to build it.
+
+《秘法铭刻》原创部分以 GNU GPL 第 3 版（仅此版本）授权，并按上述第 7 条
+附加许可允许与单独安装的游戏和运行时前置配合使用。再分发时保留授权、
+版权和免责说明。发布改版请注明改动和日期，分发二进制时按 GPL 提供对应
+源码。第三方文件的授权见 THIRD_PARTY.txt 和 licenses 目录。

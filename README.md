@@ -1,12 +1,18 @@
-# Arcane Seal 0.2.1 · 秘法铭刻
+# Arcane Seal · 秘法铭刻
 
-This is the matching source for the public Skyrim SE 1.5.97 build. Players
-should install the main file with MO2. See README-zh.txt for controls and
-installation, THIRD_PARTY.txt for dependencies and LICENSE.txt for terms.
+**Skyrim Special Edition 1.5.97.0 · SKSE64 2.0.20 · 简体中文**
 
-这是开发用源码。游玩请安装主文件。原生插件仅支持 Windows x64 版 Skyrim SE
-1.5.97.0。构建在本地完成，无需下载 C++ 依赖，也不会写入游戏安装目录。
-安装和按键说明见 README-zh.txt。所有第三方运行时仍需另装。
+在奥术附魔台将一件护甲、服装或首饰的外观封印到另一件同槽位装备上。原装备的属性和附魔保留，同款的其他装备仍然显示原貌。按 **Shift + F7** 打开铭刻界面，解封即可取回外观装备。
+
+At an Arcane Enchanter, bind an appearance to one piece of equipment while keeping its stats and enchantments. Other copies of the item keep their original appearance. Unseal it to retrieve the appearance item.
+
+- [玩家安装与操作说明](./README-zh.txt) · [运行前置与第三方代码](./THIRD_PARTY.txt) · [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/206682)
+- [浏览 0.2.1 源码](https://github.com/isonima001/ArcaneSeal/tree/v0.2.1) · [下载完整源码 ZIP](https://github.com/isonima001/ArcaneSeal/archive/refs/tags/v0.2.1.zip) · [构建说明](#build-on-windows-x64)
+- [GPL v3 许可正文](./COPYING.txt) · [原创部分授权与运行时附加许可](./LICENSE.txt)
+
+0.2.1 的源码已从 Nexus Mods 迁至此处。原安装包内 SOURCE.txt 中的旧下载位置以本页为准。游玩只需安装主文件及前置。
+
+The [v0.2.1 tag](https://github.com/isonima001/ArcaneSeal/tree/v0.2.1) preserves the complete source for the 0.2.1 player download, including C++ dependencies. It supersedes the Nexus source location mentioned in the original package. Build instructions follow.
 
 ## Build on Windows x64
 

@@ -1,16 +1,15 @@
 Arcane Seal 0.2.1 | 对应源码及构建说明
 
-在下载此安装包的 Nexus Mods 页面打开 Files，找到同版本的
-“Arcane Seal 0.2.1 - Source Code”。文件名为 ArcaneSeal-0.2.1-Source.zip，
-Nexus 可能在下载时给文件名追加编号。免费获取，游玩无需安装源码包。
-解压后阅读 README.md。源码含原生插件、界面、脚本、ESP/SEQ 生成器、
-构建和测试脚本，以及所需的第三方 C++ 源码。游戏和工具链需自行安装。
+https://github.com/isonima001/ArcaneSeal/tree/v0.2.1
+https://github.com/isonima001/ArcaneSeal/archive/refs/tags/v0.2.1.zip
 
-On the Skyrim Special Edition Nexus Mods page for Arcane Seal - Equipment
-Transmog (SE 1.5.97 Only), open Files and select “Arcane Seal 0.2.1 - Source
-Code” under Miscellaneous Files. Download ArcaneSeal-0.2.1-Source.zip at no
-extra charge. Nexus may append identifiers to the filename. README.md in
-the archive explains the build. The source is not a game installation file.
+在 GitHub 免费浏览或下载 0.2.1 的完整对应源码。解压后阅读 README.md。
+源码含原生插件、界面、脚本、ESP/SEQ 生成器、构建和测试脚本，以及所需的
+第三方 C++ 源码。游戏和工具链需自行安装。游玩无需安装源码包。
+
+The links above provide the complete corresponding source for Arcane Seal
+0.2.1 at no charge. Download and extract the ZIP, then follow README.md.
+To play, install the main mod and its prerequisites from Nexus Mods.
 
 If you mirror the binaries, provide corresponding source for that version
 as required by GNU GPL v3 section 6. When using the same-page download
